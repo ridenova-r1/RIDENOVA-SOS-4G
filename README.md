@@ -1,5 +1,7 @@
 # RIDENOVA SOS 4G
 
+> Licence : le firmware est soumis aux conditions du fichier [LICENCE.md](LICENCE.md). Usage personnel et non commercial ; toute vente soumise à l'accord préalable du fondateur.
+
 Boîtier d'alerte de chute **autonome** pour moto, **avec sa propre carte SIM** et son propre GPS. Il n'a pas besoin du téléphone pour envoyer l'alerte. Projet open source de la gamme [RIDENOVA](https://ridenova-r1.com).
 
 > ⚠️ **Électronique en cours de fabrication.** Aucun matériel n'est encore disponible. RIDENOVA SOS 4G n'est pas un dispositif de secours certifié et ne remplace ni les services d'urgence ni votre vigilance.
