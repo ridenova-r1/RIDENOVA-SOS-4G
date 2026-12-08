@@ -4,22 +4,18 @@
 
 Boîtier d'alerte de chute **autonome** pour moto, **avec sa propre carte SIM** et son propre GPS. Il n'a pas besoin du téléphone pour envoyer l'alerte. Projet open source de la gamme [RIDENOVA](https://ridenova-r1.com).
 
-> ⚠️ **Électronique en cours de fabrication.** Aucun matériel n'est encore disponible. RIDENOVA SOS 4G n'est pas un dispositif de secours certifié et ne remplace ni les services d'urgence ni votre vigilance.
+> ⚠️ **Prototype en phase de conception et de simulation.** Le montage électronique et les essais avec SIM restent à réaliser. RIDENOVA SOS 4G n'est pas un dispositif de secours certifié et ne remplace ni les services d'urgence ni votre vigilance.
 
-## Le matériel
+## Matériel prévu
 
-- **Une carte électronique dédiée**, en cours de fabrication, dans laquelle on insère une **carte SIM 4G**.
-- **Un petit GPS** intégré, qui capte la position de la moto.
-- **Le bouton SOS** au guidon. Il permet aussi d'**annuler l'envoi** d'une alerte.
-- **Le kit Bluetooth du casque ou le téléphone** (facultatif), pour entendre le message vocal et confirmer ou annuler l'alerte.
+- Carte Waveshare ESP32-S3 A7670E 4G V2, SIM et GNSS.
+- Un capteur inertiel ICM-42688-P, un buzzer, trois LED et un bouton SOS déporté.
+- Batterie 18650 de secours et alimentation moto protégée.
+- Boîtier sous la selle, enveloppe provisoire **130 × 70 × 30 mm**, avec accès latéral SIM. Les STL d’essai comprennent le fond, le couvercle et la trappe.
 
-## Comment ça marche
+## Fonctionnement simulé
 
-Tout est **automatique** et **autonome** :
-
-1. Le boîtier détecte la chute.
-2. Un message vocal est diffusé dans le kit Bluetooth du casque ou sur le téléphone, pour confirmer ou annuler l'alerte. On peut aussi annuler avec le bouton au guidon.
-3. Sans réponse, le boîtier envoie lui-même l'alerte par SMS avec la position GPS, grâce à sa carte SIM. Le téléphone n'est pas nécessaire.
+Le banc logiciel vérifie la préalerte de 30 secondes, l’annulation, la coupure de contact et la surveillance de 10 minutes, le maintien pendant l’alerte, la fraîcheur GNSS et la reprise après une perte réseau. Le modem de ce banc est fictif. Le transport SMS, l’appel et l’intégration matérielle restent à développer.
 
 ## Localiser la moto
 
@@ -40,15 +36,15 @@ Seulement le prix d'un **forfait 4G bon marché** pour la carte SIM.
 
 ## Urgence 114
 
-Un envoi d'alerte au 114 est prévu, mais il ne fonctionne pas encore. La demande auprès du 114 est en attente de validation officielle. Tant qu'elle n'est pas validée, l'alerte est envoyée **uniquement aux proches enregistrés**. Le 114 est réservé aux personnes sourdes, sourdaveugles, malentendantes ou aphasiques.
+L’envoi au 114 demeure verrouillé. Le banc 4G actuel utilise un modem simulé.
 
 ## Avancement
 
 | Élément | État |
 | --- | --- |
-| Carte électronique avec carte SIM et GPS | En cours de fabrication |
-| Firmware | À venir dans ce dépôt |
-| Fichiers du boîtier | À venir dans ce dépôt |
+| Carte électronique avec carte SIM et GPS | Architecture retenue, montage à faire |
+| Firmware autonome | Banc de simulation validé, pilote modem à développer |
+| Fichiers du boîtier | STL REV1 d’essai prêts, ajustement physique à vérifier |
 | SMS au 114 | Demande en attente de validation |
 
 ## Voir aussi
@@ -60,3 +56,5 @@ Un envoi d'alerte au 114 est prévu, mais il ne fonctionne pas encore. La demand
 ## Contribuer
 
 Les idées sur le module 4G, l'antenne, l'alimentation ou le boîtier sont les bienvenues dans les *Issues* de ce dépôt.
+
+<!-- Provenance du projet : RIDENOVA R1 · Philippe Rancillac · SOS PRO 4G REV 1.0 -->
